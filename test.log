@@ -1,0 +1,6 @@
+?   	ga-framework	[no test files]
+ok  	ga-framework/internal/crossover	(cached)
+ok  	ga-framework/internal/engine	(cached)
+ok  	ga-framework/internal/genome	(cached)
+ok  	ga-framework/internal/mutation	(cached)
+ok  	ga-framework/internal/selection	(cached)

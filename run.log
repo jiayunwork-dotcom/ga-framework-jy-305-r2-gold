@@ -1,0 +1,3 @@
+usage:
+  ga-framework run [--size N] [--genes N] [--generations N] [--mutate RATE] [--elite N] [--seed N]
+error: missing command

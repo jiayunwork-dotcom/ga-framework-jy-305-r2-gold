@@ -1,0 +1,6 @@
+?   	ga-framework	[no test files]
+ok  	ga-framework/internal/crossover	0.001s
+ok  	ga-framework/internal/engine	0.005s
+ok  	ga-framework/internal/genome	0.002s
+ok  	ga-framework/internal/mutation	0.003s
+ok  	ga-framework/internal/selection	0.001s
