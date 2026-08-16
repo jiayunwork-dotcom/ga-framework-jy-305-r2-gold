@@ -85,7 +85,7 @@ func pickElite(pop []genome.Genome, n int) []genome.Genome {
 	for i := 0; i < n && i < len(pop); i++ {
 		max := i
 		for j := i + 1; j < len(pop); j++ {
-			if pop[idx[j]].Fitness < pop[idx[max]].Fitness {
+			if pop[idx[j]].Fitness > pop[idx[max]].Fitness {
 				max = j
 			}
 		}
